@@ -1,0 +1,17 @@
+{
+  "name": "fnt-ghn-ghtk-shipping-api",
+  "displayName": "Tích hợp API tính phí, tạo vận đơn và webhook trạng thái GHN / GHTK",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-ghn-ghtk-shipping-api",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tích hợp API tính phí, tạo vận đơn và webhook trạng thái GHN / GHTK - Xây dựng lớp tích hợp vận chuyển đa nhà vận chuyển cho Giao Hàng Nhanh (GHN) và Giao | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-ghn-ghtk-shipping-api cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-ghn-ghtk-shipping-api"
+  ]
+}
